@@ -1,0 +1,1 @@
+PaperMind TXT test document. The project supports chunking, Chroma vector search, summaries, and question answering.

@@ -1,0 +1,1 @@
+PaperMind TXT live test. The document says PaperMind supports chunking, Chroma vector search, summaries, and question answering.

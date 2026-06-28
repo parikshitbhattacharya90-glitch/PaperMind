@@ -1,0 +1,7 @@
+.env
+.venv
+_pycache
+src/files/
+src/data/
+streamlit-runtime.err.log
+streamlit-runtime.log
