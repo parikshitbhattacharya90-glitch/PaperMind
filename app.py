@@ -7,10 +7,10 @@ from src.utils.logger import get_logger
 
 
 load_environment()                                       # Loads all environment variables from text file .env into a set called os.environ to be used by program     
-logger = get_logger(__name__)
+logger = get_logger(__name__)                            # Registers a logger in the name of the file 
 
 
-def apply_styles() -> None:
+def apply_styles() -> None:                                
     st.markdown(
         """
         <style>
