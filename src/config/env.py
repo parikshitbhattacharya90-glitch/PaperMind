@@ -1,12 +1,13 @@
-import os
+import os                                              # Allows program to interact with the Operating System
 
-from dotenv import load_dotenv
+from dotenv import load_dotenv                        # Imports load_dotenv
 
 
-def load_environment() -> None:
-    load_dotenv()
+def load_environment() -> None:                         # Returns nothing
+    load_dotenv()                                       # Reads .env file and loads into system variables in OS as key-value pairs
 
-    hf_token = os.getenv("HF_TOKEN")
+    # .getenv reads from those system variables
+    hf_token = os.getenv("HF_TOKEN")                            
     hub_token = os.getenv("HUGGINGFACEHUB_API_TOKEN")
     gemini_token = os.getenv("GEMINI_API_KEY")
     google_token = os.getenv("GOOGLE_API_KEY")
