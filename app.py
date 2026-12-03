@@ -1,12 +1,12 @@
-import streamlit as st
+import streamlit as st                                        # Streamlit is a library that puts HTML, CSS and Javascript in one single place making the UI easier for developers
 
-from src.config.env import load_environment
+from src.config.env import load_environment                  #Imports function "load_environment"
 from src.config.settings import APP_NAME
 from src.processing.file_brain import FileBrain
 from src.utils.logger import get_logger
 
 
-load_environment()
+load_environment()                                            
 logger = get_logger(__name__)
 
 
