@@ -1,5 +1,5 @@
 import os
-from pathlib import Path
+from pathlib import Path               # Path is a class that represents a directory path(basically numbers for int, directory for Path)
 
 from dotenv import load_dotenv
 
