@@ -6,7 +6,7 @@ from src.processing.file_brain import FileBrain
 from src.utils.logger import get_logger
 
 
-load_environment()                                            
+load_environment()                                       # Loads all environment variables from text file .env into a set called os.environ to be used by program     
 logger = get_logger(__name__)
 
 
